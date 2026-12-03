@@ -1,0 +1,20 @@
+WELCOME VIDEOTRON MAKER - PAKET APLIKASI (PWA)
+by Indra Setiawan - PGA & SHE Dept
+
+Isi folder (semua file harus diunggah bersama, dalam satu folder):
+  index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png,
+  icon-maskable-512.png, apple-touch-icon.png
+
+Agar muncul sebagai ikon di HP, folder ini harus dibuka lewat alamat https://
+(tidak bisa dari file yang dibuka langsung di penyimpanan HP). Pilih salah satu:
+  1. Netlify Drop (netlify.com/drop): seret folder ini ke halaman, dapat alamat https.
+  2. GitHub Pages: unggah folder ke repository, aktifkan Pages.
+  3. Web server internal perusahaan (minta tim IT, wajib https).
+
+Cara pasang di HP (Android, Chrome):
+  1. Buka alamat https tadi di Chrome.
+  2. Tekan tombol "Pasang aplikasi di HP ini" (atau menu titik tiga > Instal aplikasi).
+  3. Ikon "Welcome VT" muncul di layar utama. Setelah dibuka sekali, bisa dipakai tanpa internet.
+
+Data tamu dan file tidak dikirim ke server mana pun, semua diproses di HP.
+Untuk update versi: ganti index.html, lalu naikkan nomor CACHE di sw.js (mis. wvt-app-v11).
