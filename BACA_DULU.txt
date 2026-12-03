@@ -1,20 +1,18 @@
-WELCOME VIDEOTRON MAKER - PAKET APLIKASI (PWA)
-by Indra Setiawan - PGA & SHE Dept
+GUESTHUB (PWA) — PGA & SHE Dept, by Indra Setiawan
+===================================================
+Isi: index.html (dashboard), modules/ (Welcome Videotron + Name Desk), manifest, sw.js, icons/
 
-Isi folder (semua file harus diunggah bersama, dalam satu folder):
-  index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png,
-  icon-maskable-512.png, apple-touch-icon.png
+AGAR IKON MUNCUL DI HP
+1. Unggah SELURUH isi folder ini ke hosting HTTPS (SharePoint tidak bisa; pakai web server/hosting
+   internal, GitHub Pages, Netlify, dsb). Koordinasikan dengan IT jika perlu.
+2. Buka alamat https tersebut di Chrome HP -> menu ⋮ -> "Instal aplikasi" / "Tambahkan ke layar utama".
+   iPhone: Safari -> Bagikan -> "Tambah ke Layar Utama".
+3. Untuk uji di laptop: jalankan "python -m http.server 8000" di folder ini, buka http://localhost:8000
 
-Agar muncul sebagai ikon di HP, folder ini harus dibuka lewat alamat https://
-(tidak bisa dari file yang dibuka langsung di penyimpanan HP). Pilih salah satu:
-  1. Netlify Drop (netlify.com/drop): seret folder ini ke halaman, dapat alamat https.
-  2. GitHub Pages: unggah folder ke repository, aktifkan Pages.
-  3. Web server internal perusahaan (minta tim IT, wajib https).
-
-Cara pasang di HP (Android, Chrome):
-  1. Buka alamat https tadi di Chrome.
-  2. Tekan tombol "Pasang aplikasi di HP ini" (atau menu titik tiga > Instal aplikasi).
-  3. Ikon "Welcome VT" muncul di layar utama. Setelah dibuka sekali, bisa dipakai tanpa internet.
-
-Data tamu dan file tidak dikirim ke server mana pun, semua diproses di HP.
-Untuk update versi: ganti index.html, lalu naikkan nomor CACHE di sw.js (mis. wvt-app-v11).
+CATATAN
+- Name Desk memuat pustaka PDF/Excel dari internet SEKALI (lalu disimpan di perangkat).
+  Buka Name Desk sekali saat online agar berikutnya bisa offline.
+- Import .csv bisa offline; .xlsx butuh internet pertama kali.
+- Data jadwal/visitor tersimpan di browser perangkat. Gunakan Pengaturan -> Cadangkan.
+- Data ilustrasi (contoh) bisa dihapus di Pengaturan -> Hapus data ilustrasi.
+- Setelah mengganti file, naikkan nama cache di sw.js (guesthub-v1 -> v2) agar HP memperbarui.
