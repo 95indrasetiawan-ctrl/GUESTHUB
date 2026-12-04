@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "files": {
+  "index.html": "f9fdaf1a4651a6c73ecb681b0d6b0edb7c7b9cb8c8728e6ebbaa276edcbda126",
+  "app.js": "4b024233b9a5e7bdd2c926a9b7f30a4bb3fbd8cc3185d327901a7d14d9327666",
+  "theme.js": "223bfcf8a7a43dad6c1565007ca0424d01024a62ff1d38d433083b3629bbf789",
+  "sw.js": "0415540f1f38487d86cc2ffddccfd5f0e40b814acf8e258bce819e224e3200ae",
+  "manifest.webmanifest": "594d29835a8a4cfdfd31e906280eb3c68b2ea8a7c1493044ccff946097a3aec1",
+  "modules/welcome.html": "703a66ad62826857a15c4a4a578a43bc9c8cb5578b95effb14bdafa0ed1a2cb3",
+  "modules/namedesk.html": "c84ca2df09da22d15082cdc12be3367ce8d12532f1b210a0b71fc3ec0a91f25c",
+  "libs/pdfmini.js": "97e9f49f3471e49c3fbea4c20ea7cee8e6c47f987b91cdd3e69a501c18468b45",
+  "libs/xlsxmini.js": "938e4c76c333d954eb664be7e90233b6ad3057638a25ba872f43f65cce4437db"
+ }
+}
